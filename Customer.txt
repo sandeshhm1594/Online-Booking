@@ -1,3 +1,7 @@
 Customer Name: XYZ
 City: Bangalore
+<<<<<<< HEAD
 Phone : 8689689463
+=======
+Phone : 898089678
+>>>>>>> bb53b2118730b2965c9104357ee68ab2893fd54c
